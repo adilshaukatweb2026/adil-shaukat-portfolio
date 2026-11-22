@@ -1,0 +1,297 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1B0E3B;
+    color: #222;
+}
+/* header */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2D1B55;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* header h1 */
+header h1 {
+    color: #F4B942;
+    font-size: 32px;
+}
+/* nav motor property */
+nav {
+    display: flex;
+    gap: 25px;
+}
+/* nav k anchor tag */
+nav a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+/* top header div */
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+/* botton login sell */
+.buttons-login-sell {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+/* button anchor */
+.buttons-login-sell a {
+    background-color: #F4B942;
+    color: #1B0E3B;
+    border: none;
+    padding: 6px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.search-container {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.location-box {
+    width: 250px;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #6B3FA0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.location-box select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #6B3FA0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+}
+
+.search-container button {
+    background-color: #F4B942;
+    color: #1B0E3B;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.category-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.categories {
+    padding: 25px 30px;
+    color: #FFFFFF;
+}
+
+.categories h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    row-gap: 25px;
+}
+
+.category-item {
+    width: 120px;
+    text-align: center;
+}
+
+.products {
+  padding: 25px 30px;
+  color: #FFFFFF;
+}
+
+.products h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-card {
+  width: 250px;
+  background-color: #2D1B55;
+  border-radius: 10px;
+  padding: 15px;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card h3 {
+  color: #F4B942;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 13px;
+  color: #D1C7E8;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.footer {
+    background-color: #2D1B55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+    .top-header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .search-container {
+        flex-wrap: wrap;
+    }
+
+    .location-box {
+        width: 100%;
+    }
+
+    .category-list,
+    .product-list {
+        justify-content: space-evenly;
+    }
+
+    .product-card {
+        width: 220px;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .top-header {
+        justify-content: center;
+    }
+
+    .buttons-login-sell {
+        margin-left: 0;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-container input,
+    .search-container button {
+        width: 100%;
+    }
+
+    .category-list,
+    .product-list {
+        justify-content: center;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .categories,
+    .products {
+        padding: 20px 15px;
+    }
+
+    .footer {
+        padding: 20px 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
