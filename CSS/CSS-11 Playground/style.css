@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #2D1B55;
+    color: #F9A825;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #F9A825;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #F9A825;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.hero-section {
+    background-color: #B39DDB;
+    color: #311B92;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 20px;
+    color: #2D1B55;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.hero-section a {
+    display: inline-block;
+    background-color: #F9A825;
+    color: #512DA8;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-section a:hover {
+    background-color: #512DA8;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.flexbox-section {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #F3EFFF;
+}
+
+.flexbox-section h2 {
+    font-size: 38px;
+    color: #311B92;
+    margin-bottom: 15px;
+}
+
+.flexbox-section > p {
+    font-size: 18px;
+    color: #555;
+}
+
+.flex-cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.flex-card {
+    flex: 1 1 250px;
+    background-color: #2D1B55;
+    color: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.flex-card h3 {
+    color: #FFD700;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.flex-card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.flex-card:hover {
+    transform: translateY(-10px);
+    background-color: #512DA8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.mini-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.mini-container div {
+    background-color: #B39DDB;
+    color: #311B92;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.pseudo-section {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #EDE7F6;
+}
+
+.pseudo-section h2 {
+    font-size: 38px;
+    color: #311B92;
+    margin-bottom: 15px;
+}
+
+.pseudo-section > p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.pseudo-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.pseudo-card {
+    flex: 1 1 250px;
+    background-color: #2D1B55;
+    color: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.pseudo-card h3 {
+    color: #FFD700;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.pseudo-card:hover {
+    transform: translateY(-8px);
+}
+
+.pseudo-card:first-child {
+    background-color: red;
+}
+
+.pseudo-card:nth-child(2) {
+    background-color: blue;
+}
+
+.pseudo-card:last-child {
+    background-color: green;
+}
+
+.hover-section {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #F3EFFF;
+}
+
+.hover-section h2 {
+    font-size: 38px;
+    color: #311B92;
+    margin-bottom: 15px;
+}
+
+.hover-section > p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.hover-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.hover-card {
+    flex: 1;
+    background-color: #2D1B55;
+    color: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.hover-card h3 {
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+.hover-one:hover {
+    transform: translateY(-10px);
+}
+
+.hover-two:hover {
+    transform: scale(1.1);
+}
+
+.hover-three:hover {
+    transform: rotate(5deg);
+}
+
+.tooltip-section {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #EDE7F6;
+}
+
+.tooltip-section h2 {
+    font-size: 38px;
+    color: #311B92;
+    margin-bottom: 15px;
+}
+
+.tooltip-section > p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.tooltip-container {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip-container button {
+    background-color: #2D1B55;
+    color: #FFD700;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tooltip-container button::after {
+    content: "Welcome to CSS Playground!";
+    position: absolute;
+    background-color: #2D1B55;
+    color: #FFD700;
+    padding: 10px 15px;
+    border-radius: 6px;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.tooltip-container button:hover::after {
+    opacity: 1;
+}
+
+.focus-section {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #F3EFFF;
+}
+
+.focus-section h2 {
+    font-size: 38px;
+    color: #311B92;
+    margin-bottom: 15px;
+}
+
+.focus-section > p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.focus-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.focus-container input {
+    padding: 15px;
+    width: 250px;
+    border: 2px solid #B39DDB;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+.focus-container input:focus {
+    border-color: #512DA8;
+    box-shadow: 0 0 10px #B39DDB;
+    background-color: #EDE7F6;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .flex-cards,
+    .pseudo-cards,
+    .hover-cards,
+    .focus-container {
+        flex-direction: column;
+    }
+
+    .focus-container input {
+        width: 100%;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+}
+
+footer {
+    background-color: #2D1B55;
+    color: #F9A825;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 16px;
+    margin-top: 8px;
+}
